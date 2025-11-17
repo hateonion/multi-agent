@@ -1,0 +1,18 @@
+{
+  "name": "task-manager-skill",
+  "version": "1.0.0",
+  "description": "Claude Code skill for controlling multi-agent task manager",
+  "main": "skill.md",
+  "author": "Claude Code",
+  "license": "MIT",
+  "keywords": [
+    "claude",
+    "skill",
+    "task-manager",
+    "multi-agent"
+  ],
+  "files": [
+    "skill.md",
+    "lib/"
+  ]
+}
